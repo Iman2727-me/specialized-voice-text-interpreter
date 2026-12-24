@@ -1,0 +1,25 @@
+# big downloaded files (get them with setup.ps1)
+models/
+llm/
+gpu/
+
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# built app / release zips (build with scripts/build_exe.ps1)
+release/
+build/
+dist/
+*.spec
+
+# per-user data and logs: never commit (they can contain your words)
+config.json
+config.old.json
+history.jsonl
+pairs.jsonl
+learned.txt
+*.wav
+*.log
+*.tmp

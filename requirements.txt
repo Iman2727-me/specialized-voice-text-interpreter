@@ -1,0 +1,9 @@
+# Tested on Windows 11 with Python 3.12 and 3.14.
+faster-whisper==1.2.1
+ctranslate2==4.9.4
+onnxruntime==1.32.0
+av==19.1.0
+sounddevice==0.5.6
+pystray==0.19.5
+pillow==13.0.0
+numpy==2.5.5

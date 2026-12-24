@@ -1,0 +1,3 @@
+# Fix recurring mistakes. Format:  what it wrote => what you want
+# Case-insensitive, whole words only. Example:
+# cube control => kubectl

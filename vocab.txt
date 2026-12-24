@@ -1,0 +1,9 @@
+# Your words: one per line. Names, jargon, product terms, anything the app should spell your way.
+# Optional: add what it tends to hear wrong after a pipe, and it will always fix those:
+#   kubectl | cube control | cube cuddle
+# Near-misses are also snapped to these automatically. Keep it to your most important terms.
+kubectl | cube control | cube cuddle
+Kubernetes
+GitHub
+Terraform
+Postgres

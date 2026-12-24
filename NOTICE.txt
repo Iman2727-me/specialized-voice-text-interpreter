@@ -1,0 +1,20 @@
+Specialized Voice-Text Interpreter uses third-party software and models. They are not stored in this repository: setup.ps1 and
+scripts/get_gpu.ps1 download them from their publishers. A build made with scripts/build_exe.ps1 bundles them.
+
+Built with Llama
+  The text-cleanup model is Meta's Llama 3.2 1B Instruct (4-bit GGUF conversion by bartowski).
+  Llama 3.2 is licensed under the Llama 3.2 Community License, Copyright (c) Meta Platforms, Inc.
+  All Rights Reserved. License and Acceptable Use Policy: https://www.llama.com/llama3_2/license/
+  and https://www.llama.com/llama3_2/use-policy/
+  If you redistribute this bundle, include a copy of that license and keep this "Built with Llama" notice.
+
+llama.cpp (llama-server)    MIT License, (c) the ggml authors. https://github.com/ggml-org/llama.cpp
+Whisper large-v3-turbo      MIT License, (c) OpenAI. Converted for CTranslate2 (dropbox-dash/faster-whisper-large-v3-turbo).
+                            Optional GPU upgrade.
+NVIDIA cuBLAS and cuDNN     Proprietary NVIDIA licences, included in the packages on PyPI. Optional GPU upgrade; check their
+                            terms before redistributing a build made with -WithGpu.
+OpenMP runtime (libomp)     LLVM License; see llm/LICENSE-LLVM-OpenMP
+Whisper small.en            MIT License, (c) OpenAI. Converted for CTranslate2 by Systran (faster-whisper-small.en).
+faster-whisper, CTranslate2 MIT License.
+Python libraries            sounddevice (MIT), pystray (LGPL-3.0), Pillow (HPND), NumPy (BSD), ONNX Runtime (MIT),
+                            PyAV (BSD), PyInstaller bootloader (GPL with exception for bundled apps).

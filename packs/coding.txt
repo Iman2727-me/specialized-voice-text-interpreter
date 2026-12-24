@@ -1,0 +1,232 @@
+# Coding & software words. Same format as vocab.txt:  Term | what it may be heard as
+# (Only distinctive words here: everyday words like "react" or "slack" would wrongly get "corrected".)
+GitHub | git hub
+GitLab | git lab
+TypeScript | type script
+JavaScript | java script
+Node.js | node js | node j s
+Next.js | next js
+FastAPI | fast api | fast a p i
+Django
+PyTorch | pie torch | py torch
+TensorFlow | tensor flow
+NumPy | num pie | num py
+Pydantic
+Uvicorn | uvi corn | you v corn
+httpx | http x
+Playwright | play wright
+NiceGUI | nice gui | nice gooey
+Streamlit | stream lit
+Chainlit | chain lit | chain light
+PyPDF | pi pdf | py pdf
+PyMuPDF | pi mu pdf | py mu pdf | pymu pdf | pie mew pdf
+Supabase | supa base
+Firebase | fire base
+Firestore | fire store
+Crashlytics
+Netlify | net lify
+Vercel
+Vite
+Tailwind CSS | tailwind
+PostCSS | post css
+ESLint | e s lint | es lint
+oxlint | ox lint
+CodeMirror | code mirror
+DBML | d b m l
+Axios
+Expo
+React Native
+SQLite | sequel lite | s q lite
+PostgreSQL | postgres q l | post gres sql
+Postgres | post gress | post grass
+MongoDB | mongo db | mongo d b
+Redis
+Kubernetes | cooper netties
+kubectl | cube control | cube cuddle
+Docker
+Terraform | terra form
+GraphQL | graph q l | graph ql
+OAuth | o auth | oh auth
+JWT | j w t
+JSON | j son
+YAML | yam l
+CI/CD | c i c d | ci cd
+DevOps | dev ops
+API
+SDK | s d k
+CLI | c l i
+LLM | l l m
+OpenAI | open ai | open a i
+Anthropic
+ChatGPT | chat gpt | chat g p t
+Gemini
+Vertex AI | vertex a i
+Google ADK | google a d k
+Google Cloud
+Cloud Storage
+Secret Manager
+Hugging Face | hugging face
+Ollama | o llama
+llama.cpp | llama cpp | llama c p p
+PowerShell | power shell
+VS Code | v s code | vs code
+macOS | mac os
+localhost | local host
+Jupyter
+pytest | pie test | py test
+dotenv | dot env
+Salesforce | sales force
+HubSpot | hub spot
+SharePoint | share point
+Power Automate
+Zapier
+Jira
+Postman
+
+# ---- AI models, tools and platforms ----
+Llama
+Llama 3 | llama three
+Llama 3.1 | llama three point one
+Llama 3.2 | llama three point two
+Meta AI | meta ai | meta a i
+Mistral
+Mixtral | mix trail | mix tral
+Qwen | q when | quen | kwen
+DeepSeek | deep seek
+Gemma
+Phi-3 | phi three | fi three
+Claude Opus | claude opus
+Claude Sonnet | claude sonnet
+Claude Haiku | claude haiku
+Claude Code | claude code
+GPT-4o | gpt four o | g p t four o | gpt 4o
+GPT-4 | gpt four | g p t four
+GPT-5 | gpt five | g p t five
+OpenRouter | open router
+Grok
+Groq
+xAI | x ai | x a i
+Midjourney | mid journey
+Stable Diffusion
+ComfyUI | comfy ui | comfy u i
+ElevenLabs | eleven labs
+Google AI Studio | google ai studio
+Gemini API
+NotebookLM | notebook l m | notebook lm
+GitHub Copilot | github copilot
+Copilot | co pilot
+Cursor AI | cursor ai
+Windsurf | wind surf
+Replit | rep lit
+v0 | v zero
+LangChain | lang chain
+LangGraph | lang graph
+LangSmith | lang smith
+LlamaIndex | llama index
+CrewAI | crew ai | crew a i
+AutoGen | auto gen
+MCP | m c p
+Model Context Protocol
+vLLM | v l l m | v llm
+LM Studio | l m studio
+faster-whisper | faster whisper
+Hugging Face Hub
+LoRA | lora
+QLoRA | q lora | q laura
+GGUF | g g u f | gguf
+CUDA | kuda | c u d a
+cuDNN | cu d n n | coo d n n
+RAG | r a g
+embeddings
+vector database
+Pinecone | pine cone
+ChromaDB | chroma db
+Weaviate
+Qdrant | q drant
+pgvector | pg vector | p g vector
+tokenizer
+fine-tuning | fine tuning
+Kaggle
+Colab | co lab
+TensorRT | tensor r t
+ONNX | onnx | o n n x
+# ---- web, backend and tooling ----
+Prisma
+Drizzle ORM | drizzle o r m
+tRPC | t r p c | trpc
+Zod
+shadcn/ui | shad cn | shad c n | shad cn ui
+Radix UI | radix ui
+Svelte | svelt
+SvelteKit | svelte kit | svelt kit
+Vue.js | vue js
+Nuxt | nucks
+Astro
+Express.js | express js
+NestJS | nest js
+pnpm | p n p m
+npx | n p x
+Turborepo | turbo repo
+monorepo | mono repo
+Vitest | vi test | vee test
+Jest
+Storybook | story book
+Figma | fig ma
+JSX | j s x
+TSX | t s x
+useEffect | use effect
+useState | use state
+async/await | async await
+Auth0 | auth zero | auth 0
+Twilio
+SendGrid | send grid
+Fly.io | fly io | fly dot io
+Heroku
+DigitalOcean | digital ocean
+Docker Compose | docker compose
+Dockerfile | docker file
+TOML | tom l
+regex | reg ex
+NoSQL | no sql | no s q l
+ORM | o r m
+CRUD
+webhook | web hook
+webhooks | web hooks
+cron job
+RabbitMQ | rabbit m q | rabbit mq
+gRPC | g r p c | grpc
+protobuf | proto buf
+WebSocket | web socket
+WebSockets | web sockets
+CORS
+OIDC | o i d c
+SAML
+SSO | s s o
+bcrypt | b crypt
+nginx | engine x | n ginx
+Cloudflare | cloud flare
+Cloudflare Workers | cloud flare workers
+BigQuery | big query
+Cloud Run | cloud run
+Cloud Functions
+Apps Script | app script | apps script
+Google Workspace
+EC2 | e c two | e c 2
+S3 bucket | s three bucket
+DynamoDB | dynamo db | dynamo d b
+CloudFront | cloud front
+Route 53 | route fifty three
+AWS | a w s
+GCP | g c p
+Azure OpenAI | azure open ai
+Power BI | power b i
+Microsoft Graph
+Entra ID | entra i d
+Pulumi
+GitHub Actions | github actions
+virtualenv | virtual env
+venv | v env
+conda
+requirements.txt | requirements dot t x t | requirements dot txt
+package.json | package dot json
+.env file | dot env file

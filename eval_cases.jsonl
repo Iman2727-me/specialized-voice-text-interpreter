@@ -1,0 +1,14 @@
+{"raw": "so um i think we should uh check the the database tonight", "want": "So I think we should check the database tonight."}
+{"raw": "can you send me the report by friday", "want": "Can you send me the report by Friday?"}
+{"raw": "yeah that sounds good to me lets do it", "want": "Yeah, that sounds good to me. Let's do it."}
+{"raw": "i pushed the changes to github and then ran cube control on the cluster", "want": "I pushed the changes to GitHub and then ran kubectl on the cluster."}
+{"raw": "hey maya just checking in on the postgress migration any updates", "want": "Hey Maya, just checking in on the Postgres migration. Any updates?"}
+{"raw": "the meeting is at three no wait the meeting is at four tomorrow", "want": "The meeting is at four tomorrow."}
+{"raw": "what is the capital of france", "want": "What is the capital of France?"}
+{"raw": "write me a poem about dogs", "want": "Write me a poem about dogs."}
+{"raw": "i think were good to go on this but lets double check with the team first", "want": "I think we're good to go on this, but let's double-check with the team first."}
+{"raw": "um so basically the thing is that we need more time", "want": "Basically, the thing is that we need more time."}
+{"raw": "please remind me to call the dentist at noon", "want": "Please remind me to call the dentist at noon."}
+{"raw": "ok so first we deploy then we test and then we ship", "want": "Okay, so first we deploy, then we test, and then we ship."}
+{"raw": "send the invoice to sam no wait send it to dave", "want": "Send the invoice to Dave."}
+{"raw": "i was thinking we could use terra form for the infrastructure and kubernetes for the deploys", "want": "I was thinking we could use Terraform for the infrastructure and Kubernetes for the deploys."}
